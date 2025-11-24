@@ -41,7 +41,7 @@
     "decimal.js": "^10.6.0",
     "dotenv": "^17.2.1",
     "drizzle-orm": "^0.29.5",
-    "glob": "^11.0.3",
+    "glob": "^11.1.0",
     "jsonwebtoken": "^9.0.2",
     "passport": "^0.7.0",
     "passport-jwt": "^4.0.1",
